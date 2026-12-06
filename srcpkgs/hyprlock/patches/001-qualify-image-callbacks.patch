@@ -1,0 +1,38 @@
+--- a/src/renderer/widgets/Image.cpp
++++ b/src/renderer/widgets/Image.cpp
+@@ -12 +12 @@
+-CImage::~CImage() {
++::CImage::~CImage() {
+@@ -16 +16 @@
+-void CImage::registerSelf(const ASP<CImage>& self) {
++void ::CImage::registerSelf(const ASP<::CImage>& self) {
+@@ -20 +20 @@
+-static void onTimer(AWP<CImage> ref) {
++static void onTimer(AWP<::CImage> ref) {
+@@ -27 +27 @@
+-void CImage::onTimerUpdate() {
++void ::CImage::onTimerUpdate() {
+@@ -70 +70 @@
+-void CImage::plantTimer() {
++void ::CImage::plantTimer() {
+@@ -78 +78 @@
+-void CImage::configure(const std::unordered_map<std::string, std::any>& props, const SP<COutput>& pOutput) {
++void ::CImage::configure(const std::unordered_map<std::string, std::any>& props, const SP<COutput>& pOutput) {
+@@ -118 +118 @@
+-void CImage::reset() {
++void ::CImage::reset() {
+@@ -137 +137 @@
+-bool CImage::draw(const SRenderData& data) {
++bool ::CImage::draw(const SRenderData& data) {
+@@ -212 +212 @@
+-void CImage::onAssetUpdate(ResourceID id, ASP<CTexture> newAsset) {
++void ::CImage::onAssetUpdate(ResourceID id, ASP<CTexture> newAsset) {
+@@ -230 +230 @@
+-CBox CImage::getBoundingBoxWl() const {
++CBox ::CImage::getBoundingBoxWl() const {
+@@ -241 +241 @@
+-void CImage::onClick(uint32_t button, bool down, const Vector2D& pos) {
++void ::CImage::onClick(uint32_t button, bool down, const Vector2D& pos) {
+@@ -245 +245 @@
+-void CImage::onHover(const Vector2D& pos) {
++void ::CImage::onHover(const Vector2D& pos) {
