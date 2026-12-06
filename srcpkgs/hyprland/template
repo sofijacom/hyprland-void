@@ -72,7 +72,7 @@ license="BSD-3-Clause"
 homepage="https://hyprland.org/"
 changelog="https://github.com/hyprwm/Hyprland/releases"
 distfiles="https://github.com/hyprwm/Hyprland/releases/download/v${version}/source-v${version}.tar.gz"
-checksum=0cdb163cb560bef78b24a9b54d23a5ebe96028a614eb215ea13ecfcc82d305fb
+checksum=34dbec0738ab88c8228caf89385662688ab1601ea58fbe5c60a6b6ab383db46d
 make_check=no
 
 if [ "$XBPS_TARGET_LIBC" = "musl" ]; then
