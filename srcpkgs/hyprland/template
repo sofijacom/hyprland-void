@@ -1,6 +1,6 @@
 # Template file for 'hyprland'
 pkgname=hyprland
-version=0.57.1
+version=0.57.2
 revision=1
 build_style=cmake
 configure_args="
@@ -72,7 +72,7 @@ license="BSD-3-Clause"
 homepage="https://hyprland.org/"
 changelog="https://github.com/hyprwm/Hyprland/releases"
 distfiles="https://github.com/hyprwm/Hyprland/releases/download/v${version}/source-v${version}.tar.gz"
-checksum=24e7428f83115e58e5fc81f100f6b73691dcaaf7a503087391e44327a71c43ab
+checksum=0cdb163cb560bef78b24a9b54d23a5ebe96028a614eb215ea13ecfcc82d305fb
 make_check=no
 
 if [ "$XBPS_TARGET_LIBC" = "musl" ]; then

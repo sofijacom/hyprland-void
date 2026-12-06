@@ -1,6 +1,6 @@
 # Template file for 'hyprgraphics'
 pkgname=hyprgraphics
-version=0.6.0
+version=0.8.0
 revision=1
 build_style=cmake
 configure_args="--no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/usr"
@@ -13,7 +13,7 @@ maintainer="Sofiya <sofiya@v.org>"
 license="BSD-3-Clause"
 homepage="https://github.com/hyprwm/hyprgraphics"
 distfiles="https://github.com/hyprwm/hyprgraphics/archive/refs/tags/v${version}.tar.gz"
-checksum=27e9e19ff59ba75a2963d72c3dcb5c0840b266b90d7fca6d5df7cac105419b08
+checksum=5e460b1d9750b5345d4a8510bcbe91c89d30489c7f8ca29787a980d88874cd91
 make_check=no # cant run in sandbox
 
 post_install() {
