@@ -27,8 +27,8 @@
 @@ -212 +212 @@
 -void CImage::onAssetUpdate(ResourceID id, ASP<CTexture> newAsset) {
 +void ::CImage::onAssetUpdate(ResourceID id, ASP<CTexture> newAsset) {
-@@ -230 +230 @@
--CBox ::CImage::getBoundingBoxWl() const {
+@@ -230,1 +230,1 @@
+-CBox CImage::getBoundingBoxWl() const {
 +auto ::CImage::getBoundingBoxWl() const -> CBox {
 @@ -241 +241 @@
 -void CImage::onClick(uint32_t button, bool down, const Vector2D& pos) {
