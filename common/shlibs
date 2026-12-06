@@ -3,8 +3,8 @@ libhyprcursor.so.0 hyprcursor-0.1.14_1
 libhyprlang.so.2 hyprlang-0.6.8_2
 libhyprgraphics.so.7 hyprgraphics-0.8.0_1
 libhyprtoolkit.so.7 hyprtoolkit-0.7.0_1
-libhyprutils.so.13 hyprutils-0.14.3_1
-libsdbus-c++.so.2 sdbus-cpp-2.3.1_1
+libhyprutils.so.13 hyprutils-0.14.4_1
+libsdbus-c++.so.2 sdbus-cpp-2.4.0_1
 libspng.so.0 libspng-0.7.4_1
 libhyprwire.so.3 hyprwire-0.3.1_1
 liblua5.5.so.5.5 lua55-5.5.0_1
